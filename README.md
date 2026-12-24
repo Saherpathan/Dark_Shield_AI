@@ -59,18 +59,27 @@ Yet blunt rule-based filters fail just as badly: in our baseline audit on unseen
 
 
 ## System Architecture
-mermaid
+```mermaid
 flowchart TB
     A["Public Academic & Kaggle Corpora<br/>(Princeton · Waseda · Flipkart Catalog · Fake Reviews · CCPA-13)<br/>+ Strictly Separated Synthetic Sneaker Testbed (seed=42)"]
-    A --> B["Stage 1: Leak-Free DuckDB + SQL 4-Pillar Feature Store<br/>• Pillar A: UI Dark Patterns → India CCPA 2023 (13 Rules)<br/>• Pillar B: Dupes, Brand Typosquats, MRP Z-Scores & Title-vs-Spec Mismatch<br/>• Pillar C: Review Integrity (48h Burst, Verified %, Counterfeit Cues)<br/>• Pillar D: Seller Authenticity (Age, Return Rate, GSTIN, Policy)"]
-    B --> C["Stage 2: Hybrid Confidence Router"]
-    C --> D["Score < 0.25<br/>Fast Clear ($0 LLM)<br/>Protects Honest Sellers"]
-    C --> E["Score 0.25 – 0.75 (22.9%)<br/>Tier 3 Borderline AI Adjudicator<br/>Gemini Free Tier + Zero-Key CCPA-13 Rubric Fallback"]
-    C --> F["Score ≥ 0.78<br/>High-Precision Auto-Flag ($0 LLM)<br/>96.0% Precision · 2.7% Diwali Sale FPR"]
-    D --> G["Stage 3: Calibration (ECE = 0.049) & Asymmetric Cost Threshold Simulator"]
+    B["Stage 1: Leak-Free DuckDB + SQL 4-Pillar Feature Store<br/>• Pillar A: UI Dark Patterns → India CCPA 2023 (13 Rules)<br/>• Pillar B: Dupes, Brand Typosquats, MRP Z-Scores & Title-vs-Spec Mismatch<br/>• Pillar C: Review Integrity (48h Burst, Verified %, Counterfeit Cues)<br/>• Pillar D: Seller Authenticity (Age, Return Rate, GSTIN, Policy)"]
+    C["Stage 2: Hybrid Confidence Router"]
+    D["Score < 0.25<br/>Fast Clear ($0 LLM)<br/>Protects Honest Sellers"]
+    E["Score 0.25 – 0.75 (22.9%)<br/>Tier 3 Borderline AI Adjudicator<br/>Gemini Free Tier + Zero-Key CCPA-13 Rubric Fallback"]
+    F["Score ≥ 0.78<br/>High-Precision Auto-Flag ($0 LLM)<br/>96.0% Precision · 2.7% Diwali Sale FPR"]
+    G["Stage 3: Calibration (ECE = 0.049) & Asymmetric Cost Threshold Simulator"]
+    H["Stage 4: 5-Tab Human-in-the-Loop Audit Dashboard<br/>darkshield-ai.ai.studio"]
+
+    A --> B
+    B --> C
+    C --> D
+    C --> E
+    C --> F
+    D --> G
     E --> G
     F --> G
-    G --> H["Stage 4: 5-Tab Human-in-the-Loop Audit Dashboard<br/>https://darkshield-ai.ai.studio/"]
+    G --> H
+```
 
 
 ### How the Four Trust Pillars Work Together
