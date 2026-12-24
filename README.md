@@ -187,19 +187,12 @@ npm run dev
 ---
 
 
-## Collaborators
-
-
-Built as an equal-contribution team project for the **TalentSprint Data Analytics Capstone**:
-
-
-| Collaborator | Core Contributions |
-| :--- | :--- |
-| **Anusha Jagod** | Problem formulation, India CCPA 2023 compliance scope, & end-to-end solution design |
-| **Pranathi Sri Divi** ([@Pranathi-stack](https://github.com/Pranathi-stack)) | Hybrid dataset architecture, ETL pipeline, & automated data-quality / zero-leakage validation |
-| **Zashi Patil** ([@ZAPatil](https://github.com/ZAPatil)) | Evaluation methodology, analytical framework, model benchmarking, & false-positive analysis |
-| **Saher Pathan** ([@Saherpathan](https://github.com/Saherpathan)) | 4-pillar modeling structure, hybrid confidence router, & interactive Google AI Studio app |
-| **Meghana Kotharu** ([@MeghanaKotharu](https://github.com/MeghanaKotharu)) | Stakeholder presentations, end-to-end solution validation, & capstone documentation |
+## Contributors
+Saher ([@Saherpathan](https://github.com/Saherpathan))
+Anusha  ([@Anushajagod](https://github.com/Anushajagod))
+Zashi ([@zashi-handle](https://github.com/zashi-handle))
+Pranathi ([@pranathi-handle](https://github.com/pranathi-handle))
+Meghna ([@meghna-handle](https://github.com/meghna-handle))
 
 
 ---
