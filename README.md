@@ -200,7 +200,7 @@ npm run dev
 Saher ([@Saherpathan](https://github.com/Saherpathan))
 Anusha  ([@Anushajagod](https://github.com/Anushajagod))
 Zashi ([@zashi-handle](https://github.com/zashi-handle))
-Pranathi ([@pranathi-handle](https://github.com/pranathi-handle))
+Pranathi ([@pranathi-handle](https://github.com/Pranathi-stack))
 Meghna ([@meghna-handle](https://github.com/meghna-handle))
 
 
